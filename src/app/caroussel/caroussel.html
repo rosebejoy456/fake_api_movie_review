@@ -1,0 +1,21 @@
+﻿<div class="carousel-container">
+  <button class="nav-btn prev" type="button" (click)="moveSlide(-1)">❮</button>
+  <button class="nav-btn next" type="button" (click)="moveSlide(1)">❯</button>
+
+  <div class="carousel" #carousel>
+    <div class="movie-card" *ngFor="let slide of slides; let i = index" [class.liked]="slide.liked">
+      <img [src]="slide.image" [alt]="slide.title" />
+      <div class="content">
+        <h2>{{ slide.title }}</h2>
+        <p>{{ slide.description }}</p>
+        <div class="movie-actions">
+          <a class="play-btn" [href]="slide.trailer" target="_blank" rel="noreferrer">
+            <span class="play-icon"></span>
+            Watch Teaser
+          </a>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

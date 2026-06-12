@@ -1,0 +1,147 @@
+.footer {
+  padding: 40px 24px;
+  background: #070707;
+  color: #f1f1f1;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* centers everything horizontally */
+  text-align: center;    /* centers text */
+}
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+.footer-company,
+.footer-copyright {
+  text-align: center;
+  margin-top: 12px;
+}
+.footer-top {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.2fr) repeat(3, minmax(160px, 1fr));
+  gap: 32px;
+  max-width: 1200px;
+  margin: 0 auto 28px;
+  align-items: start;
+  justify-content: center;
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 34px;
+  background: #f5c518;
+  color: #101010;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.footer-branding p {
+  line-height: 1.7;
+  max-width: 420px;
+  color: #d5d5d5;
+  margin: 0;
+}
+
+.footer-links-group h3 {
+  margin: 0 0 14px;
+  font-size: 0.95rem;
+  letter-spacing: 0.12em;
+  color: #f5c518;
+  text-transform: uppercase;
+  justify-self: start;
+}
+
+.footer-links-group {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+}
+
+.footer-links-group a {
+  color: #d7d7d7;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+  justify-self: start;
+}
+
+.footer-links-group a:hover {
+  color: #ffffff;
+}
+
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-icons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-icons a {
+  width: 44px;
+  height: 44px;
+  background: #1a1a1a;
+  border-radius: 999px;
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.footer-icons a:hover {
+  transform: translateY(-3px);
+  background: #f5c518;
+  color: #101010;
+}
+
+.footer-icon {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.footer-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 22px;
+  color: #8f8f8f;
+  font-size: 0.92rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-meta strong {
+  color: #f5c518;
+}
+
+@media (max-width: 900px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+

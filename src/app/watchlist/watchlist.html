@@ -1,0 +1,39 @@
+<section class="watchlist-page">
+  <div class="watchlist-header">
+    <div>
+      <p class="eyebrow">Watchlist</p>
+      <h1>Saved movies for later</h1>
+      <p>Keep the titles you plan to watch right here. Remove any movie when you’re ready or jump back to browsing.</p>
+    </div>
+    <a routerLink="/movielist" class="primary-btn">Browse Movies</a>
+  </div>
+
+  <div class="watchlist-grid" *ngIf="watchlist().length; else emptyState">
+    <article class="watchlist-card" *ngFor="let movie of watchlist(); let i = index">
+      <img [src]="movie.poster" [alt]="movie.title" />
+      <div class="watchlist-details">
+        <div class="watchlist-meta">
+          <span class="watchlist-rating">IMDb {{ movie.rating }}</span>
+          <span>{{ movie.year }}</span>
+          <span>{{ movie.runtime }}</span>
+          <span>{{ movie.genre }}</span>
+        </div>
+        <h2>{{ movie.title }}</h2>
+        <div class="watchlist-actions">
+          <button (click)="removeMovie(movie)">
+  Remove
+</button>
+          <button class="watch-btn" (click)="openTrailer(movie.imdbId); $event.stopPropagation()">Watch Trailer</button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <ng-template #emptyState>
+    <div class="watchlist-empty">
+      <h2>Your watchlist is empty</h2>
+      <p>Browse titles and add them to your list so you can find them again later.</p>
+      <a routerLink="/movielist" class="secondary-btn">Start Browsing</a>
+    </div>
+  </ng-template>
+</section>

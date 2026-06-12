@@ -1,0 +1,88 @@
+.help-page {
+  padding: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #cdf16c;
+}
+
+.help-page__header {
+  margin-bottom: 28px;
+}
+
+.help-page__header h1 {
+  font-size: 2.2rem;
+  margin: 0 0 8px;
+}
+
+.help-page__header p {
+  margin: 0;
+  color: #bbf15e;
+}
+
+.help-page__body {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 240px 1fr;
+}
+
+.help-page__nav {
+  border-right: 1px solid #ddd;
+  padding-right: 16px;
+}
+
+.help-page__nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.help-page__nav li {
+  margin-bottom: 12px;
+}
+
+.help-page__nav a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+.help-page__nav a:hover,
+.help-page__nav a:focus {
+  text-decoration: underline;
+}
+
+.help-page__content {
+  min-width: 0;
+}
+
+.help-section {
+  margin-bottom: 32px;
+}
+
+.help-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.help-section ul {
+  list-style: disc inside;
+  margin: 0;
+  padding: 0;
+  color: #e8e0e0;
+}
+
+.help-section li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+@media (max-width: 860px) {
+  .help-page__body {
+    grid-template-columns: 1fr;
+  }
+
+  .help-page__nav {
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 16px;
+  }
+}

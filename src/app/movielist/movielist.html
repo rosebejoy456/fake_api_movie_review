@@ -1,0 +1,13 @@
+<h1 class="movie-heading">MOVIES</h1>
+<div class="container text-center">
+  <div class="row">
+    @for (item of movies; track item.id) {
+  <div class="col-md-3 mb-4">
+      <app-moviecard [item]="item"></app-moviecard>
+    </div>
+} @empty {
+  <li>There are no items.</li>
+}
+
+  </div>
+</div>

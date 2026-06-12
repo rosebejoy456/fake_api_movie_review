@@ -1,0 +1,30 @@
+<section class="signin-page">
+  <div class="signin-card">
+    <div class="signin-brand">
+      <span>IMDb</span>
+      <p>Sign in to manage your watchlist, ratings and trending picks.</p>
+    </div>
+
+    <form class="signin-form" (submit)="signIn($event)" autoComplete="off">
+      <label>
+        Email address
+        <input name="email" type="email" placeholder="example@email.com" autoComplete="off" required />
+      </label>
+
+      <label>
+        Password
+        <input name="password" type="password" placeholder="Enter your password" autoComplete="new-password" required />
+      </label>
+
+      <button type="submit" class="primary-btn">Sign In</button>
+    </form>
+
+    <div class="signin-options">
+      <a routerLink="/sign-up">Sign Up</a>
+    </div>
+
+    <div class="signin-footer">
+      <span>Need an account? Create one on IMDb.</span>
+    </div>
+  </div>
+</section>

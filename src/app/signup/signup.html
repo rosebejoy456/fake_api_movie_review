@@ -1,0 +1,24 @@
+<section class="signup-page">
+  <div class="signup-card">
+    <div class="signup-brand">
+      <span>IMDb</span>
+      <p>Sign up to manage your watchlist, ratings and trending picks.</p>
+    </div>
+    <form class="signup-form" autoComplete="off">
+    <input placeholder="Username" (input)="username = $any($event.target).value" autoComplete="off" required
+    >
+<input  (input)="email = $any($event.target).value" placeholder="Email" autoComplete="off">
+
+<input
+  
+  (input)="password = $any($event.target).value"
+  type="password"
+  placeholder="Password" autoComplete="new-password">
+  </form>
+
+<button (click)="signup()" type="submit" class="primary-btn">Sign Up</button>
+<div class="signup-footer">
+      <span>Need an account? Create one on IMDb.</span>
+    </div>
+</div>
+</section>

@@ -1,0 +1,53 @@
+.conditions-page {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 24px;
+  color: #bef467;
+}
+
+.conditions-page__header {
+  margin-bottom: 24px;
+}
+
+.conditions-page__header h1 {
+  font-size: 2rem;
+  margin: 0 0 10px;
+}
+
+.conditions-page__header p {
+  margin: 0;
+  line-height: 1.65;
+  color:#f8f9f4;
+}
+
+.conditions-page__content {
+  display: grid;
+  gap: 24px;
+}
+
+.conditions-section h2 {
+  font-size: 1.35rem;
+  margin: 0 0 10px;
+}
+
+.conditions-section p {
+  margin: 0;
+  line-height: 1.75;
+  color: #f8f9f4;
+}
+
+.conditions-section a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+.conditions-section a:hover,
+.conditions-section a:focus {
+  text-decoration: underline;
+}
+
+@media (max-width: 720px) {
+  .conditions-page {
+    padding: 18px;
+  }
+}

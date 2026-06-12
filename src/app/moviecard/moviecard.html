@@ -1,0 +1,25 @@
+<div class="card" (click)="openDetails(item)" role="link" tabindex="0">
+<img 
+  [src]="item.id === '46'
+    ? 'https://images.openai.com/static-rsc-4/Xfda2shNWRp1JpVJ5bzkYEr0vf-HX2VjLsXNkWvGpEzUrQibV4V2oo49cZ4lMDZTtZO447vKOVP9h5pA2p8zyY4q8PWMwRzMO00e9yjxXaUVnKeHKeEzYgoXVWvf8-Qlzq-M7k5ZeKA4pJn7iaHwGwIm3Aw-TtvUiwMxVRDnQG4?purpose=inline'
+    : item.poster" class="movie-image"
+  alt="{{item.title}}"
+><div class="movie-content">
+    <h2>{{ item.title }}</h2>
+    
+    <div class="movie-meta">
+      <span>Year: {{ item.year }}</span>
+      <span>IMDB: {{ item.imdbRating }}</span>
+    </div>
+    <button class="watch-btn" (click)="openTrailer(item.imdbId); $event.stopPropagation()">
+  Watch Teaser
+</button>
+<button class="add-btn" (click)="addToWatchlist(item)">
+  Add to Watchlist
+</button>
+
+  
+
+</div>
+
+

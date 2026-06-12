@@ -1,0 +1,52 @@
+.profile {
+	max-width: 420px;
+	color: #eee;
+	background: transparent;
+	padding: 18px;
+}
+
+.profile__header {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+	margin-bottom: 12px;
+}
+
+.profile__avatar {
+	width: 56px;
+	height: 56px;
+	border-radius: 50%;
+	background: #f5c518;
+	color: #101010;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-weight: 700;
+	font-size: 1.2rem;
+}
+
+.profile__meta {
+	display: flex;
+	flex-direction: column;
+}
+
+.profile__name {
+	font-weight: 700;
+}
+
+.profile__id {
+	font-size: 0.85rem;
+	color: #aaa;
+}
+
+.profile__actions {
+	display: flex;
+	gap: 10px;
+	margin-top: 8px;
+}
+
+.profile__action {
+	color: #f5c518;
+	text-decoration: none;
+	font-weight: 600;
+}

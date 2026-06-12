@@ -1,0 +1,17 @@
+<p>Movies found: {{ filteredMovies.length }}</p>
+<h2>Search Results</h2>
+
+<div *ngFor="let movie of filteredMovies">
+
+  <h3>{{ movie.title }}</h3>
+
+  <img
+    [src]="movie.poster"
+    width="150"
+  >
+
+  <p>{{ movie.year }}</p>
+<button class="add-btn" (click)="addToWatchlist(movie)">
+  Add to Watchlist
+</button>
+</div>

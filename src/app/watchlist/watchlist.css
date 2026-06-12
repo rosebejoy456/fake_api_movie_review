@@ -1,0 +1,158 @@
+﻿.watchlist-page {
+  padding: 40px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: #f2f2f2;
+}
+
+.watchlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #f5c518;
+  font-size: 0.85rem;
+}
+
+.watchlist-header h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2rem, 2.2vw, 3rem);
+}
+
+.watchlist-header p {
+  margin: 0;
+  color: #c6c6c6;
+  max-width: 610px;
+}
+
+.primary-btn,
+.secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 24px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+
+.primary-btn {
+  background: #f5c518;
+  color: #101010;
+}
+
+.secondary-btn {
+  background: transparent;
+  color: #f5c518;
+  border: 1px solid rgba(245, 197, 24, 0.5);
+}
+
+.watchlist-grid {
+  display: grid;
+  gap: 22px;
+}
+
+.watchlist-card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 22px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.watchlist-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.watchlist-details {
+  padding: 24px;
+  display: grid;
+  gap: 14px;
+}
+
+.watchlist-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #b0b0b0;
+  font-size: 0.9rem;
+}
+
+.watchlist-rating {
+  color: #f5c518;
+  font-weight: 700;
+}
+
+.watchlist-card h2 {
+  margin: 0;
+}
+
+.watchlist-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.watchlist-actions button,
+.watchlist-actions a {
+  border: 1px solid rgba(245, 197, 24, 0.35);
+  background: transparent;
+  color: #f5c518;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: bold;
+    color: #fff;
+    width: 25%;
+    margin-top: 10px;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    padding: 0.85rem 1rem;
+    text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.watchlist-actions button:hover,
+.watchlist-actions a:hover {
+  background: rgba(245, 197, 24, 0.12);
+  transform: translateY(-1px);
+  
+}
+
+.watchlist-empty {
+  text-align: center;
+  padding: 80px 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.watchlist-empty h2 {
+  margin: 0 0 12px;
+  font-size: 1.9rem;
+}
+
+.watchlist-empty p {
+  margin: 0 0 20px;
+  color: #b5b5b5;
+}
+
+@media (max-width: 860px) {
+  .watchlist-card {
+    grid-template-columns: 1fr;
+  }
+}

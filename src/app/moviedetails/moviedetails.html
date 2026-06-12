@@ -1,0 +1,74 @@
+<div *ngIf="isLoading" class="details-container">
+  <p>Loading movie details...</p>
+</div>
+
+<ng-container *ngIf="!isLoading">
+  <div *ngIf="item; else notFound" class="details-container">
+    <div class="details-top">
+      <img class="details-poster" [src]="item.poster || item.image" [alt]="item.title">
+      <div class="details-meta">
+        <h1>{{ item.title }}</h1>
+        <p class="detail-tagline">{{ item.year }} · {{ item.rated }} · {{ item.runtime }}</p>
+        <p><strong>Genre:</strong> {{ item.genre }}</p>
+        <p><strong>IMDb Rating:</strong> {{ item.imdbRating }}</p>
+        <p><strong>Released:</strong> {{ item.released }}</p>
+        <p><strong>Director:</strong> {{ item.director }}</p>
+        <p><strong>Writer:</strong> {{ item.writer }}</p>
+        <p><strong>Language:</strong> {{ item.language }}</p>
+        <p><strong>Country:</strong> {{ item.country }}</p>
+        <p><strong>Awards:</strong> {{ item.awards }}</p>
+        <p><strong>Box Office:</strong> {{ item.boxOffice }}</p>
+      </div>
+    </div>
+
+    <div class="details-section">
+      <h2>Overview</h2>
+      <p>{{ item.description || item.plot }}</p>
+    </div>
+
+    <div class="details-section" *ngIf="item.actors">
+      <h2>Cast</h2>
+      <p>{{ item.actors }}</p>
+      
+      <div *ngIf="item.localActors?.length">
+        <h3>Cast details</h3>
+        <ul class="cast-list">
+          <li *ngFor="let actor of item.localActors" class="cast-item">
+            <strong>{{ actor.name }}</strong>
+            <img class="actor-avatar" [src]="actor.image" [alt]="actor.name" />
+            <span class="actor-character">as {{ actor.character }}</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div *ngIf="item.sceneImages?.length" class="details-section">
+      <h2>Scene Images</h2>
+      <div class="scene-gallery">
+        <img *ngFor="let scene of item.sceneImages" [src]="scene" [alt]="item.title + ' scene'">
+      </div>
+    </div>
+
+    <div *ngIf="item.userReviews?.length" class="details-section">
+      <h2>User Reviews</h2>
+      <div *ngFor="let review of item.userReviews" class="review-card">
+        <p><strong>{{ review.user }}</strong> — {{ review.rating }}/5</p>
+        <p>{{ review.review }}</p>
+      </div>
+    </div>
+
+    <div *ngIf="item.criticsReviews?.length" class="details-section">
+      <h2>Critic Reviews</h2>
+      <div *ngFor="let review of item.criticsReviews" class="review-card">
+        <p><strong>{{ review.critic }}</strong> — {{ review.rating }}</p>
+        <p>{{ review.review }}</p>
+      </div>
+    </div>
+  </div>
+</ng-container>
+
+<ng-template #notFound>
+  <div class="details-container">
+    <p>Movie details not available.</p>
+  </div>
+</ng-template>

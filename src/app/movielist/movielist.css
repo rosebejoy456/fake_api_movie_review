@@ -1,0 +1,67 @@
+.movie-heading {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 2rem 0 1.5rem;
+    letter-spacing: 2px;
+    font-family: 'Segoe UI', 'Arial Black', Arial, sans-serif;
+    color: #fff;
+    text-shadow: 2px 2px 8px #e50914, 0 0 2px #000;
+}
+
+.movie-list-wrapper {
+    padding: 0 1rem 2rem;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.movie-item {
+    display: flex;
+    justify-content: center;
+}
+
+.empty-state {
+    text-align: center;
+    color: #ddd;
+    padding: 3rem 1rem;
+    font-size: 1.2rem;
+}
+
+.rating{
+    color:#ffd700;
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.release-date{
+    color:#bbb;
+    margin-bottom:14px;
+}
+
+.description{
+    color:#ddd;
+    line-height:1.5;
+    margin-bottom:20px;
+}
+
+.watch-btn{
+    display:inline-block;
+    padding:12px 22px;
+    background:#ff0055;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.watch-btn:hover{
+    background:#ff3377;
+}

@@ -1,0 +1,52 @@
+<nav class="navbar">
+  <div class="navbar__right">
+    
+    <a routerLink="/" class="navbar__brand" (click)="closeMenu()">
+      <span class="navbar__logo">IMDb</span>
+    </a>
+
+    <div class="navbar__links">
+      <a routerLink="/" class="navbar__link">Home</a>
+      <a routerLink="/movielist" class="navbar__link">Movies</a>
+      <a routerLink="/watchlist" class="navbar__link">Watchlist</a>
+      
+    </div>
+  </div>
+
+  <form class="navbar__search" (submit)="onSearch($event, searchInput.value)">
+    <svg class="navbar__search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="11" cy="11" r="7"></circle>
+      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+    </svg>
+    <input
+  #searchInput
+  type="search"
+  placeholder="Search movies, TV, celebrities..."
+>
+<button class="navbar__search-button" type="submit">Go</button>
+  </form>
+
+  <div class="navbar__actions">
+    <button class="navbar__button navbar__button--primary" routerLink="/sign-in">Sign In</button>
+     <button class="navbar__button" type="button" (click)="toggleMenu()">Menu</button>
+  </div>
+<div class="navbar__profile" title="Profile">
+      <button class="profile-button" type="button" (click)="toggleProfile()">
+        <span class="profile-avatar">{{ username ? (username.charAt(0).toUpperCase()) : '👤' }}</span>
+      </button>
+
+      <div class="profile-dropdown" *ngIf="profileOpen">
+        <div class="profile-dropdown__head">{{ username || 'Guest' }}</div>
+        <a routerLink="/profile" class="profile-dropdown__item" (click)="closeMenu()">View Profile</a>
+        <button class="profile-dropdown__item" type="button" (click)="logout()">Sign Out</button>
+      </div>
+    </div>
+  <div class="navbar__dropdown" *ngIf="menuOpen">
+    <a routerLink="/watchlist" class="dropdown-item" (click)="closeMenu()">My Watchlist</a>
+    <a routerLink="/movielist" class="dropdown-item" (click)="closeMenu()">Browse Movies</a>
+    <a routerLink="/sign-in" class="dropdown-item" (click)="closeMenu()">Sign In</a>
+    <a routerLink="/sign-up" class="dropdown-item" (click)="closeMenu()">Sign Up</a>
+
+    <a routerLink="/help" class="dropdown-item" (click)="closeMenu()">Help</a>
+  </div>
+</nav>
